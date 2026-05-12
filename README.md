@@ -10,7 +10,7 @@ This project predicts whether a bank customer is likely to churn based on custom
 
 ## 🌐 Deployment Link
 
-https://customerchurnpredictionann-ye4amtpi4nhymqbzp7blhq.streamlit.app/
+https://customerchurnpredictionann-4ptqrqcgm9wu5nrf7pf5gc.streamlit.app/
 
 ---
 
